@@ -1,0 +1,4 @@
+interface:
+  display_name: "lol年度报告数据采集skill"
+  short_description: "安全引导 WeGame 登录，采集并校验国服 LOL 对局数据与年度报告指标。"
+  default_prompt: "使用 $lol-annual-report-data-collection 引导我安全登录 WeGame，采集我本人国服英雄联盟账号最近可访问的对局数据，并列出可选的年度报告指标。"

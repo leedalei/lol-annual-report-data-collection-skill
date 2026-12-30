@@ -1,0 +1,17 @@
+# Local credentials and captured sessions
+.env
+.env.*
+*.cookie
+*.cookies
+*.har
+*.hurlvars
+cookies*.json
+secrets/
+private/
+
+# Raw or private account exports
+raw/
+raw-data/
+account/
+*.sqlite
+*.db
